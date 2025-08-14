@@ -1,0 +1,48 @@
+.conteinerProdutos{
+    display: flex;
+    gap: 40px;
+}
+
+.tableListProdutos{
+    flex:1;
+    margin-top: 20px;
+
+}
+
+.tableListProdutos table{
+    width: 100%;
+}
+
+.form-actions button{
+    background-color: rgb(248, 239, 227);
+    border-radius: 6px;
+    width: 150px;
+    height: 30px;
+    border: none;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    font-size: 1.1em;
+    
+
+
+}
+
+
+.form-group select{
+    width: 180px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    border: none;
+    font-size: 1em;
+    text-align: start;
+    padding-left: 5px;
+    border-radius: 5px;
+    height: 30px;
+
+}
+
+.form-actions button:hover{
+    background-color: rgb(245, 229, 210);
+    color: rgb(56, 56, 56);
+    cursor: pointer;
+
+
+}

@@ -1,0 +1,55 @@
+.containerClassificacaoFiscal{
+    display: flex;
+    gap: 40px;
+
+
+}
+.tableListClassificacaoFiscal{
+    flex:1;
+    margin-top: 20px;
+
+}
+.tableListClassificacaoFiscal table{
+    width: 100%;
+
+}
+
+
+.form-group{
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label{
+    font-size: 1.2em;
+    color: rgb(75, 77, 49);
+}
+
+.form-group input{
+    width: 180px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    border: none;
+    font-size: 1em;
+    text-align: start;
+    padding-left: 5px;
+
+}
+
+.form-actions button{
+    width: 200px;
+}
+
+fieldset{
+    border: none;
+    margin-top: 20px;
+
+}
+
+fieldset legend{
+    
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+

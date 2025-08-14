@@ -1,0 +1,23 @@
+.painel_adm{
+    display: flex;
+    height: 100vh;
+
+}
+
+.painel_container{
+    flex: 1;
+    padding: 20px;
+    background-color: rgb(235, 235, 235);
+    overflow-y: auto;
+}
+
+.configPainel{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+.titlePage{
+    margin-bottom: 20px;
+}

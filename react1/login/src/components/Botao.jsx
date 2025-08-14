@@ -1,8 +1,7 @@
-import "./Botao.css";
-function Botao(){
-    return(
-        <button>Botão</button>
-    );
-};
+import "./Botao.css"
 
-export default Botao;
+export const Botao = ({titulo}) => {
+  return (
+    <button id="botao">{titulo}</button>
+  )
+}

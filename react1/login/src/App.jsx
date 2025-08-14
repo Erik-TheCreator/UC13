@@ -1,12 +1,10 @@
-import Texto from "./components/texto"
-import Botao from "./components/Botao"
+import './App.css'
+import PageLogin from './pages/pagelogin'
+import ControlsPainelADM from './pages/ControlsPainelADM'
 function App() {
+      
   return (
-    <>
-    <Texto></Texto>
-    <Botao></Botao>
-    
-    </>
+    <ControlsPainelADM/>
   )
 }
 

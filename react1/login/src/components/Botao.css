@@ -1,15 +1,19 @@
-button{
-    color: black;
-    background-color:rgb(250, 0, 196);
-    width: 200px;
-    height: 50px;
-    font-size: 40px;
+#botao{
+    border: none;
+    height: 40px;
+    background-color: #ffd001;
+    border-radius: 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    
 }
 
-button:hover{
-    color: rgb(190, 187, 187);
-    background-color:rgb(184, 4, 145);
-    width: 250px;
-    height: 100px;
-    font-size: 40px;
+
+#botao:hover{
+    background-color: #ffbb00;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+
+
 }
